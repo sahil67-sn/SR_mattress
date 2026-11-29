@@ -5,9 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact SR Mattress | Call, WhatsApp or Visit in Ajmer</title>
     <meta name="description" content="Call, WhatsApp or visit SR Mattress in Ajmer for prices, wholesale quotes and delivery.">
-    <link rel="alternate" hreflang="en" href="contact.html">
-    <link rel="alternate" hreflang="hi" href="contact-hi.html">
-    <link rel="alternate" hreflang="x-default" href="contact.html">
+    <meta name="theme-color" content="#0c2350">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://srmattress.vercel.app/contact.html">
+    <meta property="og:image" content="https://srmattress.vercel.app/assets/img/navy-mattress.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:site_name" content="SR Mattress">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:title" content="Contact SR Mattress | Call, WhatsApp or Visit in Ajmer">
+    <meta property="og:description" content="Call, WhatsApp or visit SR Mattress in Ajmer for prices, wholesale quotes and delivery.">
+    <link rel="canonical" href="https://srmattress.vercel.app/contact.html">
+    <link rel="alternate" hreflang="en" href="https://srmattress.vercel.app/contact.html">
+    <link rel="alternate" hreflang="hi" href="https://srmattress.vercel.app/contact-hi.html">
+    <link rel="alternate" hreflang="x-default" href="https://srmattress.vercel.app/contact.html">
     <link rel="icon" href="assets/img/logo-light.png">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -80,11 +90,11 @@
                 <div class="row2">
                     <div class="field">
                         <label for="n">Your Name</label>
-                        <input id="n" name="Name" placeholder="Full name" required="">
+                        <input id="n" name="Name" autocomplete="name" maxlength="60" placeholder="Full name" required="">
                     </div>
                     <div class="field">
                         <label for="p">Phone Number</label>
-                        <input id="p" name="Phone" placeholder="+91 ..." required="" type="tel">
+                        <input id="p" name="Phone" autocomplete="tel" inputmode="tel" pattern="[0-9+\s\-]{10,15}" title="Enter a valid phone number (10 digits)" placeholder="+91 ..." required="" type="tel">
                     </div>
                 </div>
                 <div class="row2">
@@ -113,7 +123,7 @@
                     </div>
                     <div class="field">
                         <label for="q">Quantity</label>
-                        <input id="q" name="Quantity" type="number" min="1" placeholder="e.g. 1, 10, 50">
+                        <input id="q" name="Quantity" inputmode="numeric" type="number" min="1" placeholder="e.g. 1, 10, 50">
                     </div>
                 </div>
                 <div class="field">
@@ -210,12 +220,15 @@
             if (v("sz")) lines.push("Size: " + v("sz"));
             if (v("q")) lines.push("Quantity: " + v("q"));
             if (v("m")) lines.push("Message: " + v("m"));
-            var url = "https://wa.me/919610594105?text=" + encodeURIComponent(lines.join("\n"));
+            var url = "https://wa.me/918852099018?text=" + encodeURIComponent(lines.join("\n"));
             var w = window.open(url, "_blank", "noopener");
             if (!w) window.location.href = url;
         });
     })();
     </script>
     <script type="module" src="contact-live.js"></script>
+    <a class="wa-float" href="https://wa.me/918852099018?text=Hello%20SR%20Mattress" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+    </a>
 </body>
 </html>

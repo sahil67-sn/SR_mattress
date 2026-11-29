@@ -36,3 +36,7 @@ h1,h2,h3{ line-height:1.35; }
     border:1.5px solid var(--gold);
     padding:7px 14px;
 }
+
+/* स्लाइडर कैप्शन: देवनागरी के लिए spacing सामान्य */
+.slide-caption span{ letter-spacing:normal; text-transform:none; }
+.slide-caption h3{ line-height:1.3; }
